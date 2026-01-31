@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Uma Surpresa 💖</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Tenho algo pra te dizer…</h1>
+
+    <p>
+      Você e linda perfeita a menina dos meu sonhos e,nunca quero te perde voce e lindaaaa!!
+    </p>
+
+    <button onclick="mostrarEscolha()">Clique aqui 💌</button>
+
+    <div id="escolha" class="oculto">
+      <p class="pergunta">Você aceita descobrir isso comigo? 💖</p>
+
+      <div class="botoes">
+        <button class="sim" onclick="aceitou()">Sim 😍</button>
+        <button class="nao" id="nao">Não 🙃</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL FINAL -->
+  <div id="modal" class="modal oculto">
+    <div class="modal-conteudo">
+      <h2>Agora não tem volta 💖
+      TE AMO</h2>
+      <p>
+        Você acabou de aceitar algo especial.<br>
+        Prometo fazer valer a pena ✨
+      </p>
+      <button onclick="fecharModal()">❤️</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
